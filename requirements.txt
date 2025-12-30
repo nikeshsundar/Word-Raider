@@ -1,0 +1,11 @@
+# Word Raider - Python Requirements
+
+# This project uses only Python standard library modules
+# No external dependencies required
+
+# Python Version Required:
+# Python >= 3.6
+
+# Standard library modules used:
+# - random (for word selection)
+# - os (for terminal operations)
